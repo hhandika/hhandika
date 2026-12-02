@@ -134,13 +134,13 @@
   </clipPath>
   <g clip-path="url(#lang-bar-clip)">
     <rect x="24" y="84" width="352.0" height="12" fill="var(--md-sys-color-surface-variant)" />
-      <rect x="24.00" y="84" width="161.02" height="12" fill="#dea584" />
-      <rect x="187.02" y="84" width="99.19" height="12" fill="#00B4AB" />
-      <rect x="288.21" y="84" width="22.93" height="12" fill="#ff5a03" />
-      <rect x="313.14" y="84" width="16.47" height="12" fill="#3572A5" />
-      <rect x="331.61" y="84" width="13.68" height="12" fill="#ecdebe" />
-      <rect x="347.28" y="84" width="8.32" height="12" fill="#3178c6" />
-      <rect x="357.60" y="84" width="18.40" height="12" fill="#8e918f" />
+      <rect x="24.00" y="84" width="160.91" height="12" fill="#dea584" />
+      <rect x="186.91" y="84" width="99.12" height="12" fill="#00B4AB" />
+      <rect x="288.03" y="84" width="22.90" height="12" fill="#ff5a03" />
+      <rect x="312.93" y="84" width="16.66" height="12" fill="#3572A5" />
+      <rect x="331.59" y="84" width="13.66" height="12" fill="#ecdebe" />
+      <rect x="347.25" y="84" width="8.36" height="12" fill="#3178c6" />
+      <rect x="357.61" y="84" width="18.39" height="12" fill="#8e918f" />
   </g>
   <g transform="translate(24, 116)">
     <circle cx="6" cy="6" r="5.5" fill="#dea584" />
@@ -160,7 +160,7 @@
   <g transform="translate(212, 144)">
     <circle cx="6" cy="6" r="5.5" fill="#3572A5" />
     <text x="20" y="11" class="m3-body-medium">Python</text>
-    <text x="164" y="11" text-anchor="end" class="m3-label-medium">5.2%</text>
+    <text x="164" y="11" text-anchor="end" class="m3-label-medium">5.3%</text>
   </g>
   <g transform="translate(24, 172)">
     <circle cx="6" cy="6" r="5.5" fill="#ecdebe" />
