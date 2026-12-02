@@ -72,6 +72,18 @@ query($repositoriesCursor: String) {
   BioCosmos: repository(owner: "BioVisionLab", name: "BioCosmos") {
     ...RepoFields
   }
+  pysegul: repository(owner: "hhandika", name: "pysegul") {
+    ...RepoFields
+  }
+  nahpu_api: repository(owner: "nahpu", name: "nahpu_api") {
+    ...RepoFields
+  }
+  mammaldiversity_org: repository(owner: "mammaldiversity", name: "mammaldiversity-org") {
+    ...RepoFields
+  }
+  mdd_api: repository(owner: "mammaldiversity", name: "mdd_api") {
+    ...RepoFields
+  }
 }
 
 fragment RepoFields on Repository {

@@ -26,6 +26,16 @@ TOP_REPOS: List[Tuple[str, str]] = [
     ("BioVisionLab", "BioCosmos"),
 ]
 
+# Companion repositories whose language mix is published in data/stats.json for
+# the website's project cards, but not drawn on the Selected Repositories card.
+# Each one needs a matching alias in GRAPHQL_QUERY (hyphens become underscores).
+EXTRA_FEATURED_REPOS: List[Tuple[str, str]] = [
+    ("hhandika", "pysegul"),
+    ("nahpu", "nahpu_api"),
+    ("mammaldiversity", "mammaldiversity-org"),
+    ("mammaldiversity", "mdd_api"),
+]
+
 # Public repositories owned by organizations whose code changes by the user
 # count toward the totals alongside the user's own repositories
 EXTRA_CODE_REPOS: List[str] = [
@@ -110,12 +120,10 @@ def main() -> None:
     if code_changes["status"] == "partial":
         formatted_code_changes += "*"
 
-    top_repos_data = []
-    for owner, name in TOP_REPOS:
-        alias = name.replace("-", "_")
-        repo_info = data.get(alias)
+    def find_repo(owner: str, name: str):
+        repo_info = data.get(name.replace("-", "_"))
         if not repo_info:
-            for k, v in data.items():
+            for v in data.values():
                 if (
                     isinstance(v, dict)
                     and v.get("name") == name
@@ -123,7 +131,13 @@ def main() -> None:
                 ):
                     repo_info = v
                     break
-        top_repos_data.append(repo_info)
+        return repo_info
+
+    top_repos_data = [find_repo(owner, name) for owner, name in TOP_REPOS]
+    featured_repos = TOP_REPOS + EXTRA_FEATURED_REPOS
+    featured_repos_data = top_repos_data + [
+        find_repo(owner, name) for owner, name in EXTRA_FEATURED_REPOS
+    ]
 
     overview_data = {
         "total_stars": total_stars,
@@ -148,8 +162,8 @@ def main() -> None:
         username=username,
         overview=overview_data,
         languages=languages,
-        top_repos=TOP_REPOS,
-        repos_data=top_repos_data,
+        top_repos=featured_repos,
+        repos_data=featured_repos_data,
         code_changes=code_changes,
     )
 
