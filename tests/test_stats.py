@@ -18,7 +18,11 @@ from stats.svg_generator import (
 from stats.data_processor import DataProcessor
 from stats.github_fetcher import GitHubDataFetcher
 from stats.readme_updater import ReadmeUpdater
-from stats.summary_writer import build_summary, write_summary
+from stats.summary_writer import (
+    build_summary,
+    carry_over_failed_repos,
+    write_summary,
+)
 
 
 def test_xml_escape():
@@ -561,3 +565,73 @@ def test_relative_age():
     assert relative_age("2026-06-15T12:00:00Z", now) == "4mo ago"
     assert relative_age("2024-10-01T12:00:00Z", now) == "2y ago"
     assert relative_age(None, now) == ""
+
+
+def _code_changes(repositories, failures):
+    totals = {"additions": 0, "deletions": 0, "commits": 0}
+    for repo in repositories:
+        for key in totals:
+            totals[key] += repo[key]
+    return {
+        "status": "partial" if failures else "complete",
+        "source": "github_contributor_statistics",
+        "repositories_total": len(repositories) + len(failures),
+        "repositories_counted": len(repositories),
+        "repositories_failed": len(failures),
+        "totals": totals,
+        "repositories": repositories,
+        "failures": failures,
+    }
+
+
+def test_carry_over_failed_repos_uses_previous_counts():
+    fresh = {"name_with_owner": "a/fresh", "additions": 10, "deletions": 2, "commits": 3}
+    failures = [
+        {"name_with_owner": "a/slow", "error": "still being generated"},
+        {"name_with_owner": "a/new", "error": "still being generated"},
+    ]
+    previous = {
+        "generated_at": "2026-12-01T00:00:00+00:00",
+        "code_changes": {
+            "repositories": [
+                {"name_with_owner": "a/slow", "additions": 100, "deletions": 40, "commits": 7}
+            ]
+        },
+    }
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "stats.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(previous, f)
+        result = carry_over_failed_repos(_code_changes([fresh], failures), path)
+
+    assert result["totals"] == {"additions": 110, "deletions": 42, "commits": 10}
+    assert [r["name_with_owner"] for r in result["repositories"]] == ["a/fresh", "a/slow"]
+    assert result["failures"] == [failures[1]]
+    assert result["carried_over"][0]["name_with_owner"] == "a/slow"
+    assert result["carried_over"][0]["from"] == "2026-12-01T00:00:00+00:00"
+    assert result["status"] == "partial"
+    assert (result["repositories_counted"], result["repositories_failed"]) == (2, 1)
+
+
+def test_carry_over_failed_repos_completes_when_all_recovered():
+    failures = [{"name_with_owner": "a/slow", "error": "still being generated"}]
+    previous = {
+        "code_changes": {
+            "repositories": [
+                {"name_with_owner": "a/slow", "additions": 5, "deletions": 1, "commits": 2}
+            ]
+        }
+    }
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "stats.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(previous, f)
+        result = carry_over_failed_repos(_code_changes([], failures), path)
+        missing = carry_over_failed_repos(
+            _code_changes([], failures), os.path.join(tmp, "missing.json")
+        )
+
+    assert result["status"] == "complete"
+    assert result["failures"] == []
+    assert missing["status"] == "partial"
+    assert missing["failures"] == failures

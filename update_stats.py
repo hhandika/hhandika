@@ -8,7 +8,11 @@ from typing import List, Tuple
 from stats.github_fetcher import GitHubDataFetcher
 from stats.data_processor import DataProcessor
 from stats.readme_updater import ReadmeUpdater
-from stats.summary_writer import build_summary, write_summary
+from stats.summary_writer import (
+    build_summary,
+    carry_over_failed_repos,
+    write_summary,
+)
 from stats.svg_generator import (
     ActivityDashboardGenerator,
     OverviewDashboardGenerator,
@@ -111,6 +115,7 @@ def main() -> None:
         {"nameWithOwner": name} for name in EXTRA_CODE_REPOS if name not in owned
     ]
     code_changes = fetcher.fetch_code_changes(username, code_repos)
+    code_changes = carry_over_failed_repos(code_changes)
     additions = code_changes["totals"]["additions"]
     deletions = code_changes["totals"]["deletions"]
     formatted_code_changes = (

@@ -82,3 +82,58 @@ def write_summary(summary: Dict[str, Any], path: str = "data/stats.json") -> Non
     with open(path, "w", encoding="utf-8") as summary_file:
         json.dump(summary, summary_file, indent=2, sort_keys=True)
         summary_file.write("\n")
+
+
+def carry_over_failed_repos(
+    code_changes: Dict[str, Any], previous_path: str = "data/stats.json"
+) -> Dict[str, Any]:
+    """Reuse the last published counts for repositories GitHub did not return.
+
+    GitHub computes contributor statistics lazily, so a run can miss a repository
+    while its cache is cold. Counts from the previous summary keep that
+    repository's numbers in place; it is listed under ``carried_over`` instead of
+    ``failures``, and the run is partial only if some repository has no counts.
+    """
+    if not code_changes.get("failures"):
+        return code_changes
+    try:
+        with open(previous_path, encoding="utf-8") as previous_file:
+            previous = json.load(previous_file)
+    except (OSError, json.JSONDecodeError):
+        return code_changes
+
+    previous_counts = {
+        repo["name_with_owner"]: repo
+        for repo in previous.get("code_changes", {}).get("repositories", [])
+    }
+    totals = dict(code_changes["totals"])
+    repositories = list(code_changes["repositories"])
+    failures = []
+    carried_over = list(code_changes.get("carried_over", []))
+    for failure in code_changes["failures"]:
+        old = previous_counts.get(failure["name_with_owner"])
+        if not old:
+            failures.append(failure)
+            continue
+        counts = {key: int(old.get(key, 0)) for key in totals}
+        repositories.append({"name_with_owner": failure["name_with_owner"], **counts})
+        for key in totals:
+            totals[key] += counts[key]
+        carried_over.append(
+            {
+                "name_with_owner": failure["name_with_owner"],
+                "from": previous.get("generated_at"),
+                "error": failure.get("error"),
+            }
+        )
+
+    return {
+        **code_changes,
+        "status": "partial" if failures else "complete",
+        "repositories_counted": len(repositories),
+        "repositories_failed": len(failures),
+        "totals": totals,
+        "repositories": repositories,
+        "failures": failures,
+        "carried_over": carried_over,
+    }
