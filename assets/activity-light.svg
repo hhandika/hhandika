@@ -137,8 +137,8 @@
   <rect x="76.67" y="130.95" width="36.00" height="35.05" rx="2" fill="var(--md-sys-color-primary)" />
   <text x="94.67" y="124.95" text-anchor="middle" class="m3-body-small">14%</text>
   <text x="94.67" y="184" text-anchor="middle" class="m3-label-medium">Tue</text>
-  <rect x="129.33" y="129.93" width="36.00" height="36.07" rx="2" fill="var(--md-sys-color-primary)" />
-  <text x="147.33" y="123.93" text-anchor="middle" class="m3-body-small">14%</text>
+  <rect x="129.33" y="129.80" width="36.00" height="36.20" rx="2" fill="var(--md-sys-color-primary)" />
+  <text x="147.33" y="123.80" text-anchor="middle" class="m3-body-small">14%</text>
   <text x="147.33" y="184" text-anchor="middle" class="m3-label-medium">Wed</text>
   <rect x="182.00" y="132.42" width="36.00" height="33.58" rx="2" fill="var(--md-sys-color-primary)" />
   <text x="200.00" y="126.42" text-anchor="middle" class="m3-body-small">13%</text>
