@@ -519,9 +519,9 @@
         "name_with_owner": "nahpu/nahpu"
       },
       {
-        "additions": 136024,
-        "commits": 315,
-        "deletions": 75794,
+        "additions": 136144,
+        "commits": 317,
+        "deletions": 75924,
         "name_with_owner": "nahpu/nahpu-docs"
       },
       {
@@ -627,9 +627,9 @@
     "source": "github_contributor_statistics",
     "status": "complete",
     "totals": {
-      "additions": 3729468,
-      "commits": 13148,
-      "deletions": 1955953
+      "additions": 3729588,
+      "commits": 13150,
+      "deletions": 1956083
     }
   },
   "featured_repositories": [
@@ -1022,7 +1022,7 @@
       "name_with_owner": "mammaldiversity/mdd_api"
     }
   ],
-  "generated_at": "2026-12-07T06:18:28.573544+00:00",
+  "generated_at": "2026-12-08T09:52:45.298877+00:00",
   "language_statistics": {
     "languages": {
       "Astro": {
@@ -1145,8 +1145,8 @@
     "unit": "bytes"
   },
   "overview": {
-    "code_additions": 3729468,
-    "code_deletions": 1955953,
+    "code_additions": 3729588,
+    "code_deletions": 1956083,
     "contribution_calendar": [
       {
         "count": 31,
@@ -2609,8 +2609,12 @@
         "date": "2026-12-06"
       },
       {
-        "count": 0,
+        "count": 3,
         "date": "2026-12-07"
+      },
+      {
+        "count": 0,
+        "date": "2026-12-08"
       }
     ],
     "formatted_code_changes": "+3.7M (-2.0M)",
@@ -2634,7 +2638,7 @@
       5,
       12,
       10,
-      3,
+      4,
       2,
       5,
       5,
@@ -2642,8 +2646,8 @@
     ],
     "peak_day": "Saturday (20%)",
     "peak_hours": "Afternoon",
-    "streak_days": 100,
-    "total_contributions": 4010,
+    "streak_days": 101,
+    "total_contributions": 4013,
     "total_issues": 36,
     "total_pull_requests": 143,
     "total_repositories": 84,
@@ -2651,7 +2655,7 @@
     "total_stars": 50,
     "weekday_contributions": {
       "Fri": 446,
-      "Mon": 538,
+      "Mon": 541,
       "Sat": 815,
       "Sun": 590,
       "Thu": 522,
