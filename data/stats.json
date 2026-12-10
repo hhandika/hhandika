@@ -141,9 +141,9 @@
         "name_with_owner": "hhandika/gbfast"
       },
       {
-        "additions": 101028,
-        "commits": 496,
-        "deletions": 65849,
+        "additions": 101638,
+        "commits": 499,
+        "deletions": 65861,
         "name_with_owner": "hhandika/hhandika-com"
       },
       {
@@ -627,9 +627,9 @@
     "source": "github_contributor_statistics",
     "status": "complete",
     "totals": {
-      "additions": 3729603,
-      "commits": 13155,
-      "deletions": 1956092
+      "additions": 3730213,
+      "commits": 13158,
+      "deletions": 1956104
     }
   },
   "featured_repositories": [
@@ -1022,13 +1022,13 @@
       "name_with_owner": "mammaldiversity/mdd_api"
     }
   ],
-  "generated_at": "2026-12-09T09:45:32.439433+00:00",
+  "generated_at": "2026-12-10T13:02:48.544824+00:00",
   "language_statistics": {
     "languages": {
       "Astro": {
-        "bytes": 736246,
+        "bytes": 739677,
         "color": "#ff5a03",
-        "percentage": 7.06
+        "percentage": 7.09
       },
       "Batchfile": {
         "bytes": 7285,
@@ -1043,12 +1043,12 @@
       "C++": {
         "bytes": 157938,
         "color": "#f34b7d",
-        "percentage": 1.52
+        "percentage": 1.51
       },
       "Dart": {
         "bytes": 2986536,
         "color": "#00B4AB",
-        "percentage": 28.66
+        "percentage": 28.65
       },
       "Go": {
         "bytes": 2249,
@@ -1123,7 +1123,7 @@
       "Rust": {
         "bytes": 4811614,
         "color": "#dea584",
-        "percentage": 46.17
+        "percentage": 46.15
       },
       "Shell": {
         "bytes": 161274,
@@ -1141,12 +1141,12 @@
         "percentage": 2.93
       }
     },
-    "total": 10422283,
+    "total": 10425714,
     "unit": "bytes"
   },
   "overview": {
-    "code_additions": 3729603,
-    "code_deletions": 1956092,
+    "code_additions": 3730213,
+    "code_deletions": 1956104,
     "contribution_calendar": [
       {
         "count": 31,
@@ -2617,8 +2617,12 @@
         "date": "2026-12-08"
       },
       {
-        "count": 1,
+        "count": 4,
         "date": "2026-12-09"
+      },
+      {
+        "count": 0,
+        "date": "2026-12-10"
       }
     ],
     "formatted_code_changes": "+3.7M (-2.0M)",
@@ -2634,24 +2638,24 @@
       0,
       0,
       0,
-      7,
       15,
-      3,
-      6,
-      7,
-      5,
       14,
-      9,
+      3,
+      4,
+      8,
+      3,
+      13,
+      8,
       4,
       2,
-      5,
-      5,
+      4,
+      3,
       7
     ],
     "peak_day": "Saturday (20%)",
-    "peak_hours": "Late Afternoon",
+    "peak_hours": "Afternoon",
     "streak_days": 103,
-    "total_contributions": 4023,
+    "total_contributions": 4026,
     "total_issues": 36,
     "total_pull_requests": 145,
     "total_repositories": 84,
@@ -2664,7 +2668,7 @@
       "Sun": 590,
       "Thu": 522,
       "Tue": 551,
-      "Wed": 558
+      "Wed": 561
     }
   },
   "profile": {
