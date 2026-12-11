@@ -134,18 +134,18 @@
   </clipPath>
   <g clip-path="url(#lang-bar-clip)">
     <rect x="24" y="84" width="352.0" height="12" fill="var(--md-sys-color-surface-variant)" />
-      <rect x="24.00" y="84" width="160.45" height="12" fill="#dea584" />
-      <rect x="186.45" y="84" width="98.83" height="12" fill="#00B4AB" />
-      <rect x="287.29" y="84" width="22.97" height="12" fill="#ff5a03" />
-      <rect x="312.26" y="84" width="17.45" height="12" fill="#3572A5" />
-      <rect x="331.71" y="84" width="13.62" height="12" fill="#ecdebe" />
-      <rect x="347.34" y="84" width="8.33" height="12" fill="#3178c6" />
-      <rect x="357.66" y="84" width="18.34" height="12" fill="#8e918f" />
+      <rect x="24.00" y="84" width="160.18" height="12" fill="#dea584" />
+      <rect x="186.18" y="84" width="98.66" height="12" fill="#00B4AB" />
+      <rect x="286.84" y="84" width="23.52" height="12" fill="#ff5a03" />
+      <rect x="312.36" y="84" width="17.42" height="12" fill="#3572A5" />
+      <rect x="331.78" y="84" width="13.59" height="12" fill="#ecdebe" />
+      <rect x="347.37" y="84" width="8.32" height="12" fill="#3178c6" />
+      <rect x="357.69" y="84" width="18.31" height="12" fill="#8e918f" />
   </g>
   <g transform="translate(24, 116)">
     <circle cx="6" cy="6" r="5.5" fill="#dea584" stroke="var(--md-sys-color-outline)" stroke-width="1" />
     <text x="20" y="11" class="m3-body-medium">Rust</text>
-    <text x="164" y="11" text-anchor="end" class="m3-label-medium">46.2%</text>
+    <text x="164" y="11" text-anchor="end" class="m3-label-medium">46.1%</text>
   </g>
   <g transform="translate(212, 116)">
     <circle cx="6" cy="6" r="5.5" fill="#00B4AB" />
@@ -155,7 +155,7 @@
   <g transform="translate(24, 144)">
     <circle cx="6" cy="6" r="5.5" fill="#ff5a03" />
     <text x="20" y="11" class="m3-body-medium">Astro</text>
-    <text x="164" y="11" text-anchor="end" class="m3-label-medium">7.1%</text>
+    <text x="164" y="11" text-anchor="end" class="m3-label-medium">7.2%</text>
   </g>
   <g transform="translate(212, 144)">
     <circle cx="6" cy="6" r="5.5" fill="#3572A5" />
