@@ -141,9 +141,9 @@
         "name_with_owner": "hhandika/gbfast"
       },
       {
-        "additions": 102423,
-        "commits": 512,
-        "deletions": 66011,
+        "additions": 102656,
+        "commits": 516,
+        "deletions": 66016,
         "name_with_owner": "hhandika/hhandika-com"
       },
       {
@@ -483,9 +483,9 @@
         "name_with_owner": "hhandika/mathness"
       },
       {
-        "additions": 6239,
-        "commits": 155,
-        "deletions": 2011,
+        "additions": 6262,
+        "commits": 156,
+        "deletions": 2015,
         "name_with_owner": "hhandika/hhandika"
       },
       {
@@ -627,9 +627,9 @@
     "source": "github_contributor_statistics",
     "status": "complete",
     "totals": {
-      "additions": 3731789,
-      "commits": 13178,
-      "deletions": 1956980
+      "additions": 3732045,
+      "commits": 13183,
+      "deletions": 1956989
     }
   },
   "featured_repositories": [
@@ -641,31 +641,19 @@
           "bytes": 14009397,
           "color": "#00B4AB",
           "name": "Dart",
-          "percentage": 95.87
+          "percentage": 97.25
         },
         {
           "bytes": 342039,
           "color": "#dea584",
           "name": "Rust",
-          "percentage": 2.34
-        },
-        {
-          "bytes": 186332,
-          "color": "#ecdebe",
-          "name": "Roff",
-          "percentage": 1.28
+          "percentage": 2.37
         },
         {
           "bytes": 26973,
           "color": "#f34b7d",
           "name": "C++",
-          "percentage": 0.18
-        },
-        {
-          "bytes": 19921,
-          "color": "#DA3434",
-          "name": "CMake",
-          "percentage": 0.14
+          "percentage": 0.19
         },
         {
           "bytes": 15542,
@@ -733,61 +721,43 @@
           "bytes": 2318037,
           "color": "#00B4AB",
           "name": "Dart",
-          "percentage": 60.32
+          "percentage": 71.83
         },
         {
           "bytes": 569314,
           "color": "#dea584",
           "name": "Rust",
-          "percentage": 14.81
-        },
-        {
-          "bytes": 462660,
-          "color": "#ecdebe",
-          "name": "Roff",
-          "percentage": 12.04
+          "percentage": 17.64
         },
         {
           "bytes": 217940,
           "color": "#ff5a03",
           "name": "Astro",
-          "percentage": 5.67
-        },
-        {
-          "bytes": 133097,
-          "color": "#e34c26",
-          "name": "HTML",
-          "percentage": 3.46
+          "percentage": 6.75
         },
         {
           "bytes": 41218,
           "color": "#3572A5",
           "name": "Python",
-          "percentage": 1.07
+          "percentage": 1.28
         },
         {
           "bytes": 32103,
           "color": "#3178c6",
           "name": "TypeScript",
-          "percentage": 0.84
+          "percentage": 0.99
         },
         {
           "bytes": 27240,
           "color": "#f34b7d",
           "name": "C++",
-          "percentage": 0.71
+          "percentage": 0.84
         },
         {
           "bytes": 21114,
           "color": "#F05138",
           "name": "Swift",
-          "percentage": 0.55
-        },
-        {
-          "bytes": 20107,
-          "color": "#DA3434",
-          "name": "CMake",
-          "percentage": 0.52
+          "percentage": 0.65
         }
       ],
       "name_with_owner": "hhandika/segui"
@@ -825,61 +795,49 @@
           "bytes": 1097336,
           "color": "#00B4AB",
           "name": "Dart",
-          "percentage": 79.31
-        },
-        {
-          "bytes": 127374,
-          "color": "#e34c26",
-          "name": "HTML",
-          "percentage": 9.21
+          "percentage": 88.75
         },
         {
           "bytes": 75615,
           "color": "#dea584",
           "name": "Rust",
-          "percentage": 5.47
+          "percentage": 6.12
         },
         {
           "bytes": 26231,
           "color": "#f34b7d",
           "name": "C++",
-          "percentage": 1.9
-        },
-        {
-          "bytes": 19811,
-          "color": "#DA3434",
-          "name": "CMake",
-          "percentage": 1.43
+          "percentage": 2.12
         },
         {
           "bytes": 17502,
           "color": "#3572A5",
           "name": "Python",
-          "percentage": 1.26
+          "percentage": 1.42
         },
         {
           "bytes": 8928,
           "color": "#012456",
           "name": "PowerShell",
-          "percentage": 0.65
+          "percentage": 0.72
         },
         {
           "bytes": 6769,
           "color": "#89e051",
           "name": "Shell",
-          "percentage": 0.49
+          "percentage": 0.55
         },
         {
           "bytes": 2562,
           "color": "#F05138",
           "name": "Swift",
-          "percentage": 0.19
+          "percentage": 0.21
         },
         {
           "bytes": 1488,
           "color": "#555555",
           "name": "C",
-          "percentage": 0.11
+          "percentage": 0.12
         }
       ],
       "name_with_owner": "mammaldiversity/mdd_app"
@@ -892,37 +850,25 @@
           "bytes": 2851657,
           "color": "#DA5B0B",
           "name": "Jupyter Notebook",
-          "percentage": 49.07
+          "percentage": 49.28
         },
         {
           "bytes": 1940956,
           "color": "#3572A5",
           "name": "Python",
-          "percentage": 33.4
+          "percentage": 33.54
         },
         {
           "bytes": 990777,
           "color": "#3178c6",
           "name": "TypeScript",
-          "percentage": 17.05
-        },
-        {
-          "bytes": 23428,
-          "color": "#663399",
-          "name": "CSS",
-          "percentage": 0.4
+          "percentage": 17.12
         },
         {
           "bytes": 2958,
           "color": "#f1e05a",
           "name": "JavaScript",
           "percentage": 0.05
-        },
-        {
-          "bytes": 822,
-          "color": "#384d54",
-          "name": "Dockerfile",
-          "percentage": 0.01
         },
         {
           "bytes": 344,
@@ -979,25 +925,19 @@
           "bytes": 245586,
           "color": "#ff5a03",
           "name": "Astro",
-          "percentage": 58.11
+          "percentage": 58.16
         },
         {
           "bytes": 174616,
           "color": "#3178c6",
           "name": "TypeScript",
-          "percentage": 41.32
+          "percentage": 41.35
         },
         {
           "bytes": 2060,
           "color": "#f1e05a",
           "name": "JavaScript",
           "percentage": 0.49
-        },
-        {
-          "bytes": 372,
-          "color": "#e34c26",
-          "name": "HTML",
-          "percentage": 0.09
         }
       ],
       "name_with_owner": "mammaldiversity/mammaldiversity-org"
@@ -1022,13 +962,13 @@
       "name_with_owner": "mammaldiversity/mdd_api"
     }
   ],
-  "generated_at": "2026-12-12T13:43:40.866177+00:00",
+  "generated_at": "2026-12-12T18:19:37.563969+00:00",
   "language_statistics": {
     "languages": {
       "Astro": {
         "bytes": 758710,
         "color": "#ff5a03",
-        "percentage": 7.26
+        "percentage": 7.6
       },
       "Batchfile": {
         "bytes": 7285,
@@ -1038,17 +978,17 @@
       "C": {
         "bytes": 48368,
         "color": "#555555",
-        "percentage": 0.46
+        "percentage": 0.48
       },
       "C++": {
         "bytes": 157938,
         "color": "#f34b7d",
-        "percentage": 1.51
+        "percentage": 1.58
       },
       "Dart": {
         "bytes": 2986536,
         "color": "#00B4AB",
-        "percentage": 28.59
+        "percentage": 29.92
       },
       "Go": {
         "bytes": 2249,
@@ -1063,7 +1003,7 @@
       "JavaScript": {
         "bytes": 45831,
         "color": "#f1e05a",
-        "percentage": 0.44
+        "percentage": 0.46
       },
       "Julia": {
         "bytes": 480,
@@ -1073,7 +1013,7 @@
       "Jupyter Notebook": {
         "bytes": 32688,
         "color": "#DA5B0B",
-        "percentage": 0.31
+        "percentage": 0.33
       },
       "Kotlin": {
         "bytes": 121,
@@ -1098,55 +1038,50 @@
       "Python": {
         "bytes": 576215,
         "color": "#3572A5",
-        "percentage": 5.52
+        "percentage": 5.77
       },
       "R": {
         "bytes": 18594,
         "color": "#198CE7",
-        "percentage": 0.18
+        "percentage": 0.19
       },
       "RenderScript": {
         "bytes": 3,
         "color": null,
         "percentage": 0.0
       },
-      "Roff": {
-        "bytes": 462660,
-        "color": "#ecdebe",
-        "percentage": 4.43
-      },
       "Ruby": {
         "bytes": 22705,
         "color": "#701516",
-        "percentage": 0.22
+        "percentage": 0.23
       },
       "Rust": {
         "bytes": 4811614,
         "color": "#dea584",
-        "percentage": 46.07
+        "percentage": 48.2
       },
       "Shell": {
         "bytes": 161274,
         "color": "#89e051",
-        "percentage": 1.54
+        "percentage": 1.62
       },
       "Swift": {
         "bytes": 39521,
         "color": "#F05138",
-        "percentage": 0.38
+        "percentage": 0.4
       },
       "TypeScript": {
         "bytes": 306246,
         "color": "#3178c6",
-        "percentage": 2.93
+        "percentage": 3.07
       }
     },
-    "total": 10445133,
+    "total": 9982473,
     "unit": "bytes"
   },
   "overview": {
-    "code_additions": 3731789,
-    "code_deletions": 1956980,
+    "code_additions": 3732045,
+    "code_deletions": 1956989,
     "contribution_calendar": [
       {
         "count": 31,
@@ -2629,7 +2564,7 @@
         "date": "2026-12-11"
       },
       {
-        "count": 0,
+        "count": 5,
         "date": "2026-12-12"
       }
     ],
@@ -2662,8 +2597,8 @@
     ],
     "peak_day": "Saturday (20%)",
     "peak_hours": "Afternoon",
-    "streak_days": 105,
-    "total_contributions": 4048,
+    "streak_days": 106,
+    "total_contributions": 4053,
     "total_issues": 36,
     "total_pull_requests": 147,
     "total_repositories": 84,
@@ -2672,7 +2607,7 @@
     "weekday_contributions": {
       "Fri": 458,
       "Mon": 541,
-      "Sat": 815,
+      "Sat": 820,
       "Sun": 590,
       "Thu": 532,
       "Tue": 551,
