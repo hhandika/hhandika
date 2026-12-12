@@ -5,6 +5,8 @@ import os
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
 
+from stats.data_processor import code_language_edges
+
 
 def build_summary(
     username: str,
@@ -36,7 +38,9 @@ def build_summary(
                 {"name_with_owner": f"{owner}/{name}", "available": False}
             )
             continue
-        edges = repository.get("languages", {}).get("edges", [])
+        edges = code_language_edges(
+            repository.get("languages", {}).get("edges", [])
+        )
         language_bytes = sum(edge.get("size", 0) for edge in edges)
         featured_repositories.append(
             {

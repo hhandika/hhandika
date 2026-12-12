@@ -2,7 +2,7 @@
 
 from datetime import datetime, timezone
 from typing import Dict, Any, List, Tuple, Optional
-from stats.data_processor import DataProcessor
+from stats.data_processor import DataProcessor, code_language_edges
 from stats.m3_design_system import M3Tokens
 
 FALLBACK_COLOR = "#8e918f"
@@ -593,7 +593,7 @@ class TopReposDashboardGenerator(M3SVGGenerator):
                 full_name = "…" + full_name[-(max_title_chars - 1) :]
 
             bar_width = self.COLUMN_WIDTH - 32
-            langs = repo.get("languages", {}).get("edges", [])
+            langs = code_language_edges(repo.get("languages", {}).get("edges", []))
             total_size = sum(edge["size"] for edge in langs)
 
             legend_rects = []

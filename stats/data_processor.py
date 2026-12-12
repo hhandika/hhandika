@@ -24,7 +24,18 @@ EXCLUDED_LANGUAGES = {
     "text",
     "gitattributes",
     "gitignore",
+    # Man pages and other generated docs, not code (e.g. Flutter Linux runners)
+    "roff",
 }
+
+
+def code_language_edges(edges: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """Drops markup, config, and docs languages from a repo's language edges."""
+    return [
+        edge
+        for edge in edges
+        if edge["node"]["name"].lower() not in EXCLUDED_LANGUAGES
+    ]
 
 # Four-hour windows used to describe when activity peaks (Eastern Time)
 PEAK_HOUR_WINDOWS = [

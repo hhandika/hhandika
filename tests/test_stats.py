@@ -474,7 +474,8 @@ def test_write_complete_stats_summary():
         "description": "Example",
         "languages": {
             "edges": [
-                {"size": 75, "node": {"name": "Python", "color": "#3572A5"}}
+                {"size": 75, "node": {"name": "Python", "color": "#3572A5"}},
+                {"size": 25, "node": {"name": "Roff", "color": "#ecdebe"}},
             ]
         },
     }
@@ -499,6 +500,9 @@ def test_write_complete_stats_summary():
     assert written["code_changes"]["totals"]["additions"] == 40
     assert written["language_statistics"]["languages"]["Python"]["percentage"] == 100.0
     assert written["featured_repositories"][0]["name_with_owner"] == "hhandika/example"
+    featured_languages = written["featured_repositories"][0]["languages"]
+    assert [lang["name"] for lang in featured_languages] == ["Python"]
+    assert featured_languages[0]["percentage"] == 100.0
 
 
 def test_weekday_totals_and_peak_hour_window():
