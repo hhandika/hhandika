@@ -141,9 +141,9 @@
         "name_with_owner": "hhandika/gbfast"
       },
       {
-        "additions": 102656,
-        "commits": 516,
-        "deletions": 66016,
+        "additions": 102658,
+        "commits": 517,
+        "deletions": 66019,
         "name_with_owner": "hhandika/hhandika-com"
       },
       {
@@ -597,15 +597,15 @@
         "name_with_owner": "mammaldiversity/mammaldiversity-org"
       },
       {
-        "additions": 242306,
-        "commits": 481,
-        "deletions": 184785,
+        "additions": 242332,
+        "commits": 482,
+        "deletions": 184791,
         "name_with_owner": "mammaldiversity/mdd_app"
       },
       {
-        "additions": 25795,
-        "commits": 119,
-        "deletions": 18267,
+        "additions": 25874,
+        "commits": 121,
+        "deletions": 18313,
         "name_with_owner": "mammaldiversity/mdd_api"
       },
       {
@@ -627,9 +627,9 @@
     "source": "github_contributor_statistics",
     "status": "complete",
     "totals": {
-      "additions": 3732045,
-      "commits": 13183,
-      "deletions": 1956989
+      "additions": 3732152,
+      "commits": 13187,
+      "deletions": 1957044
     }
   },
   "featured_repositories": [
@@ -792,16 +792,16 @@
       "description": "An app for viewing mammal diversity database",
       "languages": [
         {
-          "bytes": 1097336,
+          "bytes": 1097988,
           "color": "#00B4AB",
           "name": "Dart",
-          "percentage": 88.75
+          "percentage": 88.76
         },
         {
           "bytes": 75615,
           "color": "#dea584",
           "name": "Rust",
-          "percentage": 6.12
+          "percentage": 6.11
         },
         {
           "bytes": 26231,
@@ -813,7 +813,7 @@
           "bytes": 17502,
           "color": "#3572A5",
           "name": "Python",
-          "percentage": 1.42
+          "percentage": 1.41
         },
         {
           "bytes": 8928,
@@ -922,22 +922,22 @@
       "description": "A rewrite of the ASM Mammal Diversity Database (WIP)",
       "languages": [
         {
-          "bytes": 245586,
+          "bytes": 245684,
           "color": "#ff5a03",
           "name": "Astro",
-          "percentage": 58.16
+          "percentage": 57.57
         },
         {
-          "bytes": 174616,
+          "bytes": 179043,
           "color": "#3178c6",
           "name": "TypeScript",
-          "percentage": 41.35
+          "percentage": 41.95
         },
         {
           "bytes": 2060,
           "color": "#f1e05a",
           "name": "JavaScript",
-          "percentage": 0.49
+          "percentage": 0.48
         }
       ],
       "name_with_owner": "mammaldiversity/mammaldiversity-org"
@@ -947,28 +947,28 @@
       "description": "API and CLI to interact with MDD data.",
       "languages": [
         {
-          "bytes": 183501,
+          "bytes": 186275,
           "color": "#dea584",
           "name": "Rust",
-          "percentage": 98.85
+          "percentage": 98.87
         },
         {
           "bytes": 2131,
           "color": "#89e051",
           "name": "Shell",
-          "percentage": 1.15
+          "percentage": 1.13
         }
       ],
       "name_with_owner": "mammaldiversity/mdd_api"
     }
   ],
-  "generated_at": "2026-12-12T18:19:37.563969+00:00",
+  "generated_at": "2026-12-13T11:44:47.118487+00:00",
   "language_statistics": {
     "languages": {
       "Astro": {
-        "bytes": 758710,
+        "bytes": 765834,
         "color": "#ff5a03",
-        "percentage": 7.6
+        "percentage": 7.67
       },
       "Batchfile": {
         "bytes": 7285,
@@ -988,7 +988,7 @@
       "Dart": {
         "bytes": 2986536,
         "color": "#00B4AB",
-        "percentage": 29.92
+        "percentage": 29.89
       },
       "Go": {
         "bytes": 2249,
@@ -1036,9 +1036,9 @@
         "percentage": 0.03
       },
       "Python": {
-        "bytes": 576215,
+        "bytes": 577009,
         "color": "#3572A5",
-        "percentage": 5.77
+        "percentage": 5.78
       },
       "R": {
         "bytes": 18594,
@@ -1058,12 +1058,12 @@
       "Rust": {
         "bytes": 4811614,
         "color": "#dea584",
-        "percentage": 48.2
+        "percentage": 48.16
       },
       "Shell": {
         "bytes": 161274,
         "color": "#89e051",
-        "percentage": 1.62
+        "percentage": 1.61
       },
       "Swift": {
         "bytes": 39521,
@@ -1071,46 +1071,18 @@
         "percentage": 0.4
       },
       "TypeScript": {
-        "bytes": 306246,
+        "bytes": 306998,
         "color": "#3178c6",
         "percentage": 3.07
       }
     },
-    "total": 9982473,
+    "total": 9991143,
     "unit": "bytes"
   },
   "overview": {
-    "code_additions": 3732045,
-    "code_deletions": 1956989,
+    "code_additions": 3732152,
+    "code_deletions": 1957044,
     "contribution_calendar": [
-      {
-        "count": 31,
-        "date": "2025-12-07"
-      },
-      {
-        "count": 14,
-        "date": "2025-12-08"
-      },
-      {
-        "count": 9,
-        "date": "2025-12-09"
-      },
-      {
-        "count": 3,
-        "date": "2025-12-10"
-      },
-      {
-        "count": 13,
-        "date": "2025-12-11"
-      },
-      {
-        "count": 19,
-        "date": "2025-12-12"
-      },
-      {
-        "count": 0,
-        "date": "2025-12-13"
-      },
       {
         "count": 0,
         "date": "2025-12-14"
@@ -2564,8 +2536,12 @@
         "date": "2026-12-11"
       },
       {
-        "count": 5,
+        "count": 15,
         "date": "2026-12-12"
+      },
+      {
+        "count": 0,
+        "date": "2026-12-13"
       }
     ],
     "formatted_code_changes": "+3.7M (-2.0M)",
@@ -2582,36 +2558,36 @@
       0,
       0,
       15,
-      16,
-      6,
-      5,
-      10,
-      3,
-      6,
+      13,
+      7,
+      8,
+      11,
+      1,
+      7,
       12,
       1,
-      1,
+      0,
+      2,
       3,
-      3,
-      6
+      4
     ],
-    "peak_day": "Saturday (20%)",
+    "peak_day": "Saturday (21%)",
     "peak_hours": "Afternoon",
     "streak_days": 106,
-    "total_contributions": 4053,
+    "total_contributions": 4063,
     "total_issues": 36,
     "total_pull_requests": 147,
     "total_repositories": 84,
-    "total_reviews": 46,
+    "total_reviews": 49,
     "total_stars": 50,
     "weekday_contributions": {
-      "Fri": 458,
-      "Mon": 541,
-      "Sat": 820,
-      "Sun": 590,
-      "Thu": 532,
-      "Tue": 551,
-      "Wed": 561
+      "Fri": 439,
+      "Mon": 527,
+      "Sat": 830,
+      "Sun": 559,
+      "Thu": 519,
+      "Tue": 542,
+      "Wed": 558
     }
   },
   "profile": {
