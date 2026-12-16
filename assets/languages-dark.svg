@@ -134,28 +134,28 @@
   </clipPath>
   <g clip-path="url(#lang-bar-clip)">
     <rect x="24" y="84" width="352.0" height="12" fill="var(--md-sys-color-surface-variant)" />
-      <rect x="24.00" y="84" width="167.49" height="12" fill="#dea584" />
-      <rect x="193.49" y="84" width="103.20" height="12" fill="#00B4AB" />
-      <rect x="298.70" y="84" width="25.03" height="12" fill="#ff5a03" />
-      <rect x="325.73" y="84" width="18.33" height="12" fill="#3572A5" />
-      <rect x="346.05" y="84" width="8.81" height="12" fill="#3178c6" />
-      <rect x="356.87" y="84" width="3.68" height="12" fill="#89e051" />
-      <rect x="362.55" y="84" width="13.45" height="12" fill="#8e918f" />
+      <rect x="24.00" y="84" width="167.95" height="12" fill="#dea584" />
+      <rect x="193.95" y="84" width="102.77" height="12" fill="#00B4AB" />
+      <rect x="298.71" y="84" width="24.92" height="12" fill="#ff5a03" />
+      <rect x="325.63" y="84" width="18.54" height="12" fill="#3572A5" />
+      <rect x="346.18" y="84" width="8.77" height="12" fill="#3178c6" />
+      <rect x="356.95" y="84" width="3.66" height="12" fill="#89e051" />
+      <rect x="362.60" y="84" width="13.40" height="12" fill="#8e918f" />
   </g>
   <g transform="translate(24, 116)">
     <circle cx="6" cy="6" r="5.5" fill="#dea584" />
     <text x="20" y="11" class="m3-body-medium">Rust</text>
-    <text x="164" y="11" text-anchor="end" class="m3-label-medium">48.2%</text>
+    <text x="164" y="11" text-anchor="end" class="m3-label-medium">48.3%</text>
   </g>
   <g transform="translate(212, 116)">
     <circle cx="6" cy="6" r="5.5" fill="#00B4AB" />
     <text x="20" y="11" class="m3-body-medium">Dart</text>
-    <text x="164" y="11" text-anchor="end" class="m3-label-medium">29.9%</text>
+    <text x="164" y="11" text-anchor="end" class="m3-label-medium">29.8%</text>
   </g>
   <g transform="translate(24, 144)">
     <circle cx="6" cy="6" r="5.5" fill="#ff5a03" />
     <text x="20" y="11" class="m3-body-medium">Astro</text>
-    <text x="164" y="11" text-anchor="end" class="m3-label-medium">7.7%</text>
+    <text x="164" y="11" text-anchor="end" class="m3-label-medium">7.6%</text>
   </g>
   <g transform="translate(212, 144)">
     <circle cx="6" cy="6" r="5.5" fill="#3572A5" />

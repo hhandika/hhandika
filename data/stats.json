@@ -243,9 +243,9 @@
         "name_with_owner": "hhandika/segul-ffi"
       },
       {
-        "additions": 9238,
-        "commits": 63,
-        "deletions": 2691,
+        "additions": 10869,
+        "commits": 66,
+        "deletions": 3036,
         "name_with_owner": "hhandika/pysegul"
       },
       {
@@ -627,9 +627,9 @@
     "source": "github_contributor_statistics",
     "status": "complete",
     "totals": {
-      "additions": 3737059,
-      "commits": 13202,
-      "deletions": 1961819
+      "additions": 3738690,
+      "commits": 13205,
+      "deletions": 1962164
     }
   },
   "featured_repositories": [
@@ -890,16 +890,16 @@
       "description": "Python library using SEGUL API",
       "languages": [
         {
-          "bytes": 85871,
+          "bytes": 118877,
           "color": "#dea584",
           "name": "Rust",
-          "percentage": 70.05
+          "percentage": 72.38
         },
         {
-          "bytes": 36712,
+          "bytes": 45360,
           "color": "#3572A5",
           "name": "Python",
-          "percentage": 29.95
+          "percentage": 27.62
         }
       ],
       "name_with_owner": "hhandika/pysegul"
@@ -962,13 +962,13 @@
       "name_with_owner": "mammaldiversity/mdd_api"
     }
   ],
-  "generated_at": "2026-12-15T18:22:27.266652+00:00",
+  "generated_at": "2026-12-16T11:03:25.952206+00:00",
   "language_statistics": {
     "languages": {
       "Astro": {
-        "bytes": 767390,
+        "bytes": 767495,
         "color": "#ff5a03",
-        "percentage": 7.68
+        "percentage": 7.65
       },
       "Batchfile": {
         "bytes": 7285,
@@ -983,12 +983,12 @@
       "C++": {
         "bytes": 157938,
         "color": "#f34b7d",
-        "percentage": 1.58
+        "percentage": 1.57
       },
       "Dart": {
         "bytes": 2986536,
         "color": "#00B4AB",
-        "percentage": 29.89
+        "percentage": 29.76
       },
       "Go": {
         "bytes": 2249,
@@ -1036,9 +1036,9 @@
         "percentage": 0.03
       },
       "Python": {
-        "bytes": 577009,
+        "bytes": 585657,
         "color": "#3572A5",
-        "percentage": 5.77
+        "percentage": 5.84
       },
       "R": {
         "bytes": 18594,
@@ -1056,9 +1056,9 @@
         "percentage": 0.23
       },
       "Rust": {
-        "bytes": 4811614,
+        "bytes": 4844620,
         "color": "#dea584",
-        "percentage": 48.15
+        "percentage": 48.28
       },
       "Shell": {
         "bytes": 161274,
@@ -1068,20 +1068,20 @@
       "Swift": {
         "bytes": 39521,
         "color": "#F05138",
-        "percentage": 0.4
+        "percentage": 0.39
       },
       "TypeScript": {
         "bytes": 306998,
         "color": "#3178c6",
-        "percentage": 3.07
+        "percentage": 3.06
       }
     },
-    "total": 9992699,
+    "total": 10034458,
     "unit": "bytes"
   },
   "overview": {
-    "code_additions": 3737059,
-    "code_deletions": 1961819,
+    "code_additions": 3738690,
+    "code_deletions": 1962164,
     "contribution_calendar": [
       {
         "count": 0,
@@ -2476,7 +2476,7 @@
         "date": "2026-11-26"
       },
       {
-        "count": 6,
+        "count": 7,
         "date": "2026-11-27"
       },
       {
@@ -2548,14 +2548,18 @@
         "date": "2026-12-14"
       },
       {
-        "count": 2,
+        "count": 4,
         "date": "2026-12-15"
+      },
+      {
+        "count": 0,
+        "date": "2026-12-16"
       }
     ],
     "formatted_code_changes": "+3.7M (-2.0M)",
     "hourly_events_et": [
       5,
-      0,
+      2,
       0,
       0,
       0,
@@ -2564,37 +2568,37 @@
       0,
       1,
       0,
-      1,
+      2,
+      2,
+      4,
       8,
-      5,
-      7,
-      13,
+      14,
       16,
       5,
-      6,
+      7,
       8,
-      0,
+      2,
       4,
       2,
       6,
-      6
+      7
     ],
     "peak_day": "Saturday (21%)",
     "peak_hours": "Afternoon",
     "streak_days": 109,
-    "total_contributions": 3994,
+    "total_contributions": 3997,
     "total_issues": 35,
     "total_pull_requests": 145,
     "total_repositories": 84,
     "total_reviews": 51,
     "total_stars": 50,
     "weekday_contributions": {
-      "Fri": 439,
+      "Fri": 440,
       "Mon": 540,
       "Sat": 830,
       "Sun": 564,
       "Thu": 519,
-      "Tue": 544,
+      "Tue": 546,
       "Wed": 558
     }
   },
