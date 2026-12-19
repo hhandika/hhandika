@@ -243,9 +243,9 @@
         "name_with_owner": "hhandika/segul-ffi"
       },
       {
-        "additions": 11300,
-        "commits": 68,
-        "deletions": 3336,
+        "additions": 11304,
+        "commits": 69,
+        "deletions": 3340,
         "name_with_owner": "hhandika/pysegul"
       },
       {
@@ -591,9 +591,9 @@
         "name_with_owner": "nahpu/nahpu-dev"
       },
       {
-        "additions": 356954,
-        "commits": 1203,
-        "deletions": 257863,
+        "additions": 357390,
+        "commits": 1205,
+        "deletions": 258228,
         "name_with_owner": "mammaldiversity/mammaldiversity-org"
       },
       {
@@ -627,9 +627,9 @@
     "source": "github_contributor_statistics",
     "status": "complete",
     "totals": {
-      "additions": 3741495,
-      "commits": 13220,
-      "deletions": 1963165
+      "additions": 3741935,
+      "commits": 13223,
+      "deletions": 1963534
     }
   },
   "featured_repositories": [
@@ -890,16 +890,16 @@
       "description": "Python library using SEGUL API",
       "languages": [
         {
-          "bytes": 118877,
+          "bytes": 118826,
           "color": "#dea584",
           "name": "Rust",
-          "percentage": 72.38
+          "percentage": 72.37
         },
         {
           "bytes": 45360,
           "color": "#3572A5",
           "name": "Python",
-          "percentage": 27.62
+          "percentage": 27.63
         }
       ],
       "name_with_owner": "hhandika/pysegul"
@@ -922,16 +922,16 @@
       "description": "A rewrite of the ASM Mammal Diversity Database (WIP)",
       "languages": [
         {
-          "bytes": 251227,
+          "bytes": 250281,
           "color": "#ff5a03",
           "name": "Astro",
-          "percentage": 53.15
+          "percentage": 52.91
         },
         {
-          "bytes": 219252,
+          "bytes": 220573,
           "color": "#3178c6",
           "name": "TypeScript",
-          "percentage": 46.39
+          "percentage": 46.63
         },
         {
           "bytes": 2184,
@@ -947,22 +947,22 @@
       "description": "API and CLI to interact with MDD data.",
       "languages": [
         {
-          "bytes": 189908,
+          "bytes": 191842,
           "color": "#dea584",
           "name": "Rust",
-          "percentage": 98.89
+          "percentage": 98.9
         },
         {
           "bytes": 2131,
           "color": "#89e051",
           "name": "Shell",
-          "percentage": 1.11
+          "percentage": 1.1
         }
       ],
       "name_with_owner": "mammaldiversity/mdd_api"
     }
   ],
-  "generated_at": "2026-12-18T03:58:44.048120+00:00",
+  "generated_at": "2026-12-19T03:54:45.261536+00:00",
   "language_statistics": {
     "languages": {
       "Astro": {
@@ -1056,7 +1056,7 @@
         "percentage": 0.23
       },
       "Rust": {
-        "bytes": 4844620,
+        "bytes": 4844569,
         "color": "#dea584",
         "percentage": 48.27
       },
@@ -1076,12 +1076,12 @@
         "percentage": 3.06
       }
     },
-    "total": 10036291,
+    "total": 10036240,
     "unit": "bytes"
   },
   "overview": {
-    "code_additions": 3741495,
-    "code_deletions": 1963165,
+    "code_additions": 3741935,
+    "code_deletions": 1963534,
     "contribution_calendar": [
       {
         "count": 0,
@@ -2556,19 +2556,23 @@
         "date": "2026-12-16"
       },
       {
-        "count": 4,
+        "count": 6,
         "date": "2026-12-17"
       },
       {
-        "count": 0,
+        "count": 4,
         "date": "2026-12-18"
+      },
+      {
+        "count": 0,
+        "date": "2026-12-19"
       }
     ],
     "formatted_code_changes": "+3.7M (-2.0M)",
     "hourly_events_et": [
+      1,
       2,
-      2,
-      0,
+      1,
       0,
       0,
       0,
@@ -2580,32 +2584,32 @@
       2,
       1,
       9,
-      13,
-      13,
-      8,
-      8,
-      10,
+      9,
+      14,
+      9,
+      6,
+      14,
       3,
       4,
       2,
       5,
-      7
+      8
     ],
     "peak_day": "Saturday (21%)",
     "peak_hours": "Afternoon",
-    "streak_days": 111,
-    "total_contributions": 4021,
+    "streak_days": 112,
+    "total_contributions": 4027,
     "total_issues": 35,
     "total_pull_requests": 147,
     "total_repositories": 84,
-    "total_reviews": 54,
+    "total_reviews": 55,
     "total_stars": 50,
     "weekday_contributions": {
-      "Fri": 440,
+      "Fri": 444,
       "Mon": 540,
       "Sat": 830,
       "Sun": 564,
-      "Thu": 523,
+      "Thu": 525,
       "Tue": 546,
       "Wed": 578
     }
