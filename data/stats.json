@@ -243,9 +243,9 @@
         "name_with_owner": "hhandika/segul-ffi"
       },
       {
-        "additions": 11304,
-        "commits": 69,
-        "deletions": 3340,
+        "additions": 11428,
+        "commits": 70,
+        "deletions": 3450,
         "name_with_owner": "hhandika/pysegul"
       },
       {
@@ -627,9 +627,9 @@
     "source": "github_contributor_statistics",
     "status": "complete",
     "totals": {
-      "additions": 3742920,
-      "commits": 13246,
-      "deletions": 1965099
+      "additions": 3743044,
+      "commits": 13247,
+      "deletions": 1965209
     }
   },
   "featured_repositories": [
@@ -890,16 +890,16 @@
       "description": "Python library using SEGUL API",
       "languages": [
         {
-          "bytes": 118826,
+          "bytes": 118600,
           "color": "#dea584",
           "name": "Rust",
-          "percentage": 72.37
+          "percentage": 71.8
         },
         {
-          "bytes": 45360,
+          "bytes": 46585,
           "color": "#3572A5",
           "name": "Python",
-          "percentage": 27.63
+          "percentage": 28.2
         }
       ],
       "name_with_owner": "hhandika/pysegul"
@@ -962,7 +962,7 @@
       "name_with_owner": "mammaldiversity/mdd_api"
     }
   ],
-  "generated_at": "2026-12-25T04:42:08.890306+00:00",
+  "generated_at": "2026-12-26T04:39:28.694905+00:00",
   "language_statistics": {
     "languages": {
       "Astro": {
@@ -1036,9 +1036,9 @@
         "percentage": 0.03
       },
       "Python": {
-        "bytes": 585657,
+        "bytes": 586882,
         "color": "#3572A5",
-        "percentage": 5.84
+        "percentage": 5.85
       },
       "R": {
         "bytes": 18594,
@@ -1056,9 +1056,9 @@
         "percentage": 0.23
       },
       "Rust": {
-        "bytes": 4844569,
+        "bytes": 4844343,
         "color": "#dea584",
-        "percentage": 48.33
+        "percentage": 48.32
       },
       "Shell": {
         "bytes": 161274,
@@ -1076,12 +1076,12 @@
         "percentage": 3.06
       }
     },
-    "total": 10023912,
+    "total": 10024911,
     "unit": "bytes"
   },
   "overview": {
-    "code_additions": 3742920,
-    "code_deletions": 1965099,
+    "code_additions": 3743044,
+    "code_deletions": 1965209,
     "contribution_calendar": [
       {
         "count": 0,
@@ -2560,13 +2560,17 @@
         "date": "2026-12-24"
       },
       {
-        "count": 0,
+        "count": 4,
         "date": "2026-12-25"
+      },
+      {
+        "count": 0,
+        "date": "2026-12-26"
       }
     ],
     "formatted_code_changes": "+3.7M (-2.0M)",
     "hourly_events_et": [
-      0,
+      1,
       2,
       2,
       0,
@@ -2579,29 +2583,29 @@
       0,
       2,
       5,
-      8,
-      8,
+      7,
+      7,
       15,
       9,
       9,
-      15,
-      6,
+      14,
+      5,
       3,
+      4,
       2,
-      0,
-      8
+      7
     ],
     "peak_day": "Saturday (21%)",
     "peak_hours": "Late Afternoon",
-    "streak_days": 118,
-    "total_contributions": 4001,
+    "streak_days": 119,
+    "total_contributions": 4005,
     "total_issues": 35,
     "total_pull_requests": 152,
     "total_repositories": 84,
     "total_reviews": 56,
     "total_stars": 50,
     "weekday_contributions": {
-      "Fri": 434,
+      "Fri": 438,
       "Mon": 511,
       "Sat": 838,
       "Sun": 566,
