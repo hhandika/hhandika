@@ -137,8 +137,8 @@
   <rect x="76.67" y="131.74" width="36.00" height="34.26" rx="2" fill="var(--md-sys-color-primary)" />
   <text x="94.67" y="125.74" text-anchor="middle" class="m3-body-small">14%</text>
   <text x="94.67" y="184" text-anchor="middle" class="m3-label-medium">Tue</text>
-  <rect x="129.33" y="131.44" width="36.00" height="34.56" rx="2" fill="var(--md-sys-color-primary)" />
-  <text x="147.33" y="125.44" text-anchor="middle" class="m3-body-small">14%</text>
+  <rect x="129.33" y="131.31" width="36.00" height="34.69" rx="2" fill="var(--md-sys-color-primary)" />
+  <text x="147.33" y="125.31" text-anchor="middle" class="m3-body-small">14%</text>
   <text x="147.33" y="184" text-anchor="middle" class="m3-label-medium">Wed</text>
   <rect x="182.00" y="133.96" width="36.00" height="32.04" rx="2" fill="var(--md-sys-color-primary)" />
   <text x="200.00" y="127.96" text-anchor="middle" class="m3-body-small">13%</text>
@@ -154,9 +154,9 @@
   <text x="358.00" y="184" text-anchor="middle" class="m3-label-medium">Sun</text>
   <text x="440" y="88" class="m3-title-small">By hour (ET)</text>
   <text x="792" y="88" text-anchor="end" class="m3-label-medium">Peak: Afternoon</text>
-  <rect x="440.00" y="162.29" width="11.67" height="3.71" rx="2" fill="var(--md-sys-color-primary)" />
-  <rect x="454.67" y="162.29" width="11.67" height="3.71" rx="2" fill="var(--md-sys-color-primary)" />
-  <rect x="469.33" y="151.14" width="11.67" height="14.86" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="440.00" y="162.00" width="11.67" height="4.00" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="454.67" y="162.00" width="11.67" height="4.00" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="469.33" y="154.00" width="11.67" height="12.00" rx="2" fill="var(--md-sys-color-primary)" />
   <rect x="484.00" y="164" width="11.67" height="2" fill="var(--md-sys-color-surface-variant)" />
   <rect x="498.67" y="164" width="11.67" height="2" fill="var(--md-sys-color-surface-variant)" />
   <rect x="513.33" y="164" width="11.67" height="2" fill="var(--md-sys-color-surface-variant)" />
@@ -165,19 +165,19 @@
   <rect x="557.33" y="164" width="11.67" height="2" fill="var(--md-sys-color-surface-variant)" />
   <rect x="572.00" y="164" width="11.67" height="2" fill="var(--md-sys-color-surface-variant)" />
   <rect x="586.67" y="164" width="11.67" height="2" fill="var(--md-sys-color-surface-variant)" />
-  <rect x="601.33" y="158.57" width="11.67" height="7.43" rx="2" fill="var(--md-sys-color-primary)" />
-  <rect x="616.00" y="136.29" width="11.67" height="29.71" rx="2" fill="var(--md-sys-color-tertiary)" />
-  <rect x="630.67" y="136.29" width="11.67" height="29.71" rx="2" fill="var(--md-sys-color-tertiary)" />
-  <rect x="645.33" y="143.71" width="11.67" height="22.29" rx="2" fill="var(--md-sys-color-tertiary)" />
+  <rect x="601.33" y="158.00" width="11.67" height="8.00" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="616.00" y="130.00" width="11.67" height="36.00" rx="2" fill="var(--md-sys-color-tertiary)" />
+  <rect x="630.67" y="146.00" width="11.67" height="20.00" rx="2" fill="var(--md-sys-color-tertiary)" />
+  <rect x="645.33" y="138.00" width="11.67" height="28.00" rx="2" fill="var(--md-sys-color-tertiary)" />
   <rect x="660.00" y="114.00" width="11.67" height="52.00" rx="2" fill="var(--md-sys-color-tertiary)" />
-  <rect x="674.67" y="140.00" width="11.67" height="26.00" rx="2" fill="var(--md-sys-color-primary)" />
-  <rect x="689.33" y="136.29" width="11.67" height="29.71" rx="2" fill="var(--md-sys-color-primary)" />
-  <rect x="704.00" y="125.14" width="11.67" height="40.86" rx="2" fill="var(--md-sys-color-primary)" />
-  <rect x="718.67" y="143.71" width="11.67" height="22.29" rx="2" fill="var(--md-sys-color-primary)" />
-  <rect x="733.33" y="151.14" width="11.67" height="14.86" rx="2" fill="var(--md-sys-color-primary)" />
-  <rect x="748.00" y="143.71" width="11.67" height="22.29" rx="2" fill="var(--md-sys-color-primary)" />
-  <rect x="762.67" y="154.86" width="11.67" height="11.14" rx="2" fill="var(--md-sys-color-primary)" />
-  <rect x="777.33" y="136.29" width="11.67" height="29.71" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="674.67" y="134.00" width="11.67" height="32.00" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="689.33" y="134.00" width="11.67" height="32.00" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="704.00" y="130.00" width="11.67" height="36.00" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="718.67" y="142.00" width="11.67" height="24.00" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="733.33" y="150.00" width="11.67" height="16.00" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="748.00" y="138.00" width="11.67" height="28.00" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="762.67" y="146.00" width="11.67" height="20.00" rx="2" fill="var(--md-sys-color-primary)" />
+  <rect x="777.33" y="130.00" width="11.67" height="36.00" rx="2" fill="var(--md-sys-color-primary)" />
   <text x="440.00" y="184" class="m3-label-medium">12 AM</text>
   <text x="528.00" y="184" class="m3-label-medium">6 AM</text>
   <text x="616.00" y="184" class="m3-label-medium">12 PM</text>
