@@ -140,8 +140,8 @@
   <rect x="129.33" y="131.31" width="36.00" height="34.69" rx="2" fill="var(--md-sys-color-primary)" />
   <text x="147.33" y="125.31" text-anchor="middle" class="m3-body-small">14%</text>
   <text x="147.33" y="184" text-anchor="middle" class="m3-label-medium">Wed</text>
-  <rect x="182.00" y="133.96" width="36.00" height="32.04" rx="2" fill="var(--md-sys-color-primary)" />
-  <text x="200.00" y="127.96" text-anchor="middle" class="m3-body-small">13%</text>
+  <rect x="182.00" y="133.90" width="36.00" height="32.10" rx="2" fill="var(--md-sys-color-primary)" />
+  <text x="200.00" y="127.90" text-anchor="middle" class="m3-body-small">13%</text>
   <text x="200.00" y="184" text-anchor="middle" class="m3-label-medium">Thu</text>
   <rect x="234.67" y="139.08" width="36.00" height="26.92" rx="2" fill="var(--md-sys-color-primary)" />
   <text x="252.67" y="133.08" text-anchor="middle" class="m3-body-small">11%</text>
@@ -168,7 +168,7 @@
   <rect x="601.33" y="158.00" width="11.67" height="8.00" rx="2" fill="var(--md-sys-color-primary)" />
   <rect x="616.00" y="130.00" width="11.67" height="36.00" rx="2" fill="var(--md-sys-color-tertiary)" />
   <rect x="630.67" y="146.00" width="11.67" height="20.00" rx="2" fill="var(--md-sys-color-tertiary)" />
-  <rect x="645.33" y="138.00" width="11.67" height="28.00" rx="2" fill="var(--md-sys-color-tertiary)" />
+  <rect x="645.33" y="134.00" width="11.67" height="32.00" rx="2" fill="var(--md-sys-color-tertiary)" />
   <rect x="660.00" y="114.00" width="11.67" height="52.00" rx="2" fill="var(--md-sys-color-tertiary)" />
   <rect x="674.67" y="134.00" width="11.67" height="32.00" rx="2" fill="var(--md-sys-color-primary)" />
   <rect x="689.33" y="134.00" width="11.67" height="32.00" rx="2" fill="var(--md-sys-color-primary)" />
